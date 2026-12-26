@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HumanBot</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<div id="login" class="card hidden">
+  <h1>HumanBot</h1>
+  <p class="muted">لوحة التحكم</p>
+  <input id="pw" type="password" placeholder="كلمة المرور">
+  <button onclick="login()">دخول</button>
+</div>
+
+<div id="app" class="hidden">
+  <header>
+    <h1>HumanBot</h1>
+    <button class="ghost" onclick="logout()">خروج</button>
+  </header>
+
+  <section class="card">
+    <h2>إضافة حساب</h2>
+    <div class="grid">
+      <input id="a-label" placeholder="اسم الحساب">
+      <input id="a-token" placeholder="التوكن">
+      <input id="a-budget" type="number" value="400">
+      <input id="a-name" placeholder="اسم الشخصية">
+      <input id="a-style" placeholder="الأسلوب الأولي (بذرة)">
+      <button onclick="addAccount()">إضافة</button>
+    </div>
+  </section>
+
+  <section id="accounts"></section>
+  <section class="card"><h2>السجل الحي</h2><div id="feed"></div></section>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
